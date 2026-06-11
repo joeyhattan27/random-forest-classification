@@ -1,0 +1,54 @@
+feature,importance
+num__Birthday_count,0.2126829919033146
+num__Employed_days,0.16034392098818476
+num__Annual_income,0.1289650420121145
+num__Family_Members,0.0376031395892481
+num__CHILDREN,0.023556627251338245
+cat__Housing_type_Municipal apartment,0.020805587684151798
+num__Phone,0.019181273558460794
+cat__Type_Occupation_Laborers,0.0173793621568671
+num__Work_Phone,0.017279716565354375
+cat__EDUCATION_Secondary / secondary special,0.016857606271296753
+cat__Marital_status_Single / not married,0.016219785585717555
+cat__GENDER_M,0.015650195730011456
+cat__Car_Owner_Y,0.015436113116637298
+cat__Type_Income_Commercial associate,0.015307400474487583
+cat__Propert_Owner_Y,0.015028568525449499
+cat__Car_Owner_N,0.014946007153878525
+cat__EDUCATION_Higher education,0.01486705671900066
+cat__Type_Income_Pensioner,0.014740005209372657
+cat__Type_Income_Working,0.014540604048680947
+cat__Propert_Owner_N,0.014366943281915644
+cat__Marital_status_Married,0.014285882473516979
+cat__GENDER_F,0.01392019740500105
+cat__Type_Occupation_Core staff,0.01279549642774635
+cat__Type_Occupation_IT staff,0.01169626697736417
+num__EMAIL_ID,0.011664366370209773
+cat__Type_Occupation_Security staff,0.011433608615329858
+cat__Marital_status_Separated,0.010752571953348042
+cat__EDUCATION_Lower secondary,0.010343469409321081
+cat__Type_Occupation_High skill tech staff,0.007323458064673568
+cat__Type_Occupation_Drivers,0.007050589358260907
+cat__Housing_type_House / apartment,0.007007570282944852
+cat__Housing_type_Rented apartment,0.006439988138963842
+cat__Type_Occupation_Accountants,0.006244781114575424
+cat__Housing_type_Co-op apartment,0.005769856063278078
+cat__Marital_status_Widow,0.005654855977993475
+cat__Type_Occupation_Cooking staff,0.005571318980956564
+cat__Type_Occupation_Managers,0.005435956079824686
+cat__Type_Occupation_Sales staff,0.005390619865158932
+cat__Type_Income_State servant,0.0053687538159757076
+cat__Type_Occupation_Low-skill Laborers,0.004686045877827957
+cat__EDUCATION_Incomplete higher,0.004339775347290442
+cat__Marital_status_Civil marriage,0.004324344863663884
+cat__Type_Occupation_Medicine staff,0.0043026646774465376
+cat__Housing_type_Office apartment,0.004037572696661623
+cat__Type_Occupation_Waiters/barmen staff,0.0030764954028454647
+cat__Housing_type_With parents,0.0029000145620191827
+cat__Type_Occupation_Cleaning staff,0.0023651970375972017
+cat__Type_Occupation_Private service staff,2.818921842090283e-05
+cat__Type_Occupation_Realty agents,1.790359248068398e-05
+cat__Type_Occupation_Secretaries,1.4241523820041436e-05
+cat__EDUCATION_Academic degree,0.0
+num__Mobile_phone,0.0
+cat__Type_Occupation_HR staff,0.0
